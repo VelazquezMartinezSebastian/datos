@@ -1,2 +1,3 @@
 Nombre : Sebastian Velazquez Martinez 
 Edad : 19 años 
+Especialidad : Ing. en Infraestructura de Redes 
